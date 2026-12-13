@@ -3,198 +3,284 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Chatbot Akademik</title>
-
+    <title>Universitas Pamulang | Layanan Akademik</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
-
 <body>
-
-    <div class="chat-container">
-
-        <!-- Header -->
-        <div class="chat-header">
-        <img
-            src="{{ url_for('static', filename='LOGO_UNPAM.webp') }}"
-            alt="Logo Universitas Pamulang"
-            class="unpam-logo"
-        >
-        <h1>Selamat datang,<br>Mahasiswa!</h1>
-        <p>Saya AsepBot Akademik UNPAM.</p>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="#">
+                <img src="{{ url_for('static', filename='LOGO_UNPAM.webp') }}" alt="Logo Universitas Pamulang">
+                <span><strong>UNIVERSITAS PAMULANG</strong><small>Unggul, Berkarakter, dan Berdaya Saing</small></span>
+            </a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">☰</button>
+            <nav class="main-nav" id="mainNav">
+                <a href="#beranda">Beranda</a>
+                <a href="#layanan">Layanan</a>
+                <a href="#akademik">Akademik</a>
+                <a href="#tentang">Tentang UNPAM</a>
+            </nav>
+            <a class="header-button" href="#layanan">Jelajahi Layanan</a>
         </div>
+    </header>
 
-
-        <!-- Area Chat -->
-        <div id="chatbox" class="chatbox">
-
-            <!-- Pesan awal Bot -->
-             <div class="message bot" id="welcomeMessage">
-                <div class="bubble_welcome">
-                     Silakan tanyakan informasi sekitar perkuliahan.
+    <main>
+        <section class="hero" id="beranda">
+            <div class="hero-content">
+                <span class="eyebrow"><span class="eyebrow-dot"></span> PUSAT INFORMASI AKADEMIK</span>
+                <h1>Selamat Datang di<br><span>Universitas Pamulang</span></h1>
+                <p>Temukan informasi akademik dan layanan kemahasiswaan dengan lebih mudah. AsepBot siap membantu menjawab pertanyaan seputar perkuliahan UNPAM.</p>
+                <div class="hero-actions">
+                    <button class="primary-button" id="heroChatButton">Tanya AsepBot <span>↗</span></button>
+                    <a class="secondary-button" href="#layanan">Lihat Layanan</a>
                 </div>
-             </div>
+                <div class="hero-note"><span class="online-dot"></span> Asisten informasi akademik tersedia melalui chatbot</div>
+            </div>
+            <div class="hero-visual" aria-label="Ilustrasi layanan akademik">
+                <div class="visual-orbit orbit-one"></div>
+                <div class="visual-orbit orbit-two"></div>
+                <div class="visual-card">
+                    <div class="visual-card-top"><span class="mini-logo">U</span><span>UNPAM DIGITAL SERVICE</span><span class="visual-menu">•••</span></div>
+                    <div class="visual-illustration">
+                        <div class="book book-back"></div>
+                        <div class="book book-front"><span></span><span></span><span></span></div>
+                        <div class="grad-cap">⌁</div>
+                        <div class="sparkle sparkle-one">✦</div>
+                        <div class="sparkle sparkle-two">✧</div>
+                    </div>
+                    <div class="visual-card-bottom"><strong>Informasi Akademik</strong><span>Akses informasi lebih praktis</span></div>
+                </div>
+                <div class="floating-tag tag-top"><span>✦</span> Layanan Mahasiswa</div>
+                <div class="floating-tag tag-bottom"><span class="online-dot"></span> AsepBot Online</div>
+            </div>
+        </section>
 
+        <section class="trust-strip">
+            <div><strong>Informasi</strong><span>Akademik terpusat</span></div>
+            <div><strong>Responsif</strong><span>Mudah diakses</span></div>
+            <div><strong>Praktis</strong><span>Melalui chatbot</span></div>
+        </section>
+
+        <section class="services section" id="layanan">
+            <div class="section-heading">
+                <span class="section-kicker">LAYANAN KAMPUS</span>
+                <h2>Butuh informasi apa hari ini?</h2>
+                <p>Jelajahi informasi yang sering dibutuhkan mahasiswa Universitas Pamulang.</p>
+            </div>
+            <div class="service-grid">
+                <article class="service-card">
+                    <div class="service-icon icon-blue">▤</div>
+                    <h3>Informasi Akademik</h3>
+                    <p>Informasi seputar kegiatan dan administrasi akademik mahasiswa.</p>
+                    <a href="#akademik">Pelajari lebih lanjut <span>→</span></a>
+                </article>
+                <article class="service-card">
+                    <div class="service-icon icon-gold">▣</div>
+                    <h3>Layanan Kemahasiswaan</h3>
+                    <p>Bantuan informasi mengenai berbagai kebutuhan layanan mahasiswa.</p>
+                    <a href="#akademik">Pelajari lebih lanjut <span>→</span></a>
+                </article>
+                <article class="service-card">
+                    <div class="service-icon icon-teal">✉</div>
+                    <h3>Bantuan AsepBot</h3>
+                    <p>Tanyakan hal yang ingin kamu ketahui melalui asisten chatbot akademik.</p>
+                    <button class="text-button" id="serviceChatButton">Mulai bertanya <span>→</span></button>
+                </article>
+            </div>
+        </section>
+
+        <section class="info-section" id="akademik">
+            <div class="info-inner">
+                <div>
+                    <span class="section-kicker light-kicker">ASEPBOT AKADEMIK UNPAM</span>
+                    <h2>Satu tempat untuk menemukan jawaban.</h2>
+                    <p>Gunakan AsepBot untuk mencari informasi seputar perkuliahan. Klik tombol chatbot di halaman ini dan tuliskan pertanyaanmu.</p>
+                    <button class="light-button" id="infoChatButton">Mulai Chat dengan AsepBot <span>↗</span></button>
+                </div>
+                <div class="info-decoration">
+                    <div class="chat-symbol">✳</div>
+                    <div class="chat-lines"><i></i><i></i><i></i></div>
+                    <span class="decoration-caption">ASK · LEARN · GROW</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="about section" id="tentang">
+            <div class="about-mark">U</div>
+            <div>
+                <span class="section-kicker">TENTANG LAYANAN</span>
+                <h2>Informasi kampus lebih dekat dengan mahasiswa.</h2>
+                <p>Halaman ini merupakan antarmuka layanan chatbot akademik Universitas Pamulang yang membantu mahasiswa memperoleh informasi melalui percakapan.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-brand"><strong>UNIVERSITAS PAMULANG</strong><span>Layanan Informasi Akademik</span></div>
+            <span>© 2026 Universitas Pamulang. Halaman layanan chatbot akademik.</span>
         </div>
+    </footer>
 
-        <!-- Input -->
-        <div class="input-area">
-            <input
-                type="text"
-                id="message"
-                placeholder="Ketik pertanyaan..."
-                autocomplete="off"
-            >
+    <!-- Tombol pembuka chatbot -->
+    <button class="chat-launcher" id="chatLauncher" aria-label="Buka AsepBot" aria-expanded="false">
+        <span class="launcher-icon">✳</span>
+        <span class="launcher-label">Tanya AsepBot</span>
+        <span class="launcher-ping"></span>
+    </button>
 
-            <button onclick="sendMessage()">Kirim</button>
+    <!-- Pop-up chatbot -->
+    <section class="chat-popup" id="chatPopup" aria-label="Chatbot AsepBot Akademik" aria-hidden="true">
+        <div class="chat-header">
+            <div class="bot-avatar">U</div>
+            <div class="chat-heading">
+                <strong>AsepBot Akademik</strong>
+                <span><i class="online-dot"></i> Asisten Informasi UNPAM</span>
+            </div>
+            <button class="chat-close" id="chatClose" aria-label="Tutup chatbot">×</button>
         </div>
-
-        <div class="hint">
-            Tekan Enter untuk mengirim
-        </div>
-
-    </div>
-
-
-<script>
-
-async function sendMessage() {
-
-    const input = document.getElementById("message");
-    const chatbox = document.getElementById("chatbox");
-
-    const message = input.value.trim();
-    
-    if (message !== "") {
-    const welcome = document.getElementById("welcomeMessage");
-    if (welcome) {
-        welcome.style.display = "none";
-    }}
-
-    if (message === "") return;
-
-
-    // =========================
-    // PESAN USER
-    // =========================
-
-    chatbox.innerHTML += `
-        <div class="message user">
-            <div class="bubble">
-                ${message}
+        <div class="chatbox" id="chatbox" aria-live="polite">
+            <div class="chat-date">MULAI PERCAKAPAN</div>
+            <div class="message bot" id="welcomeMessage">
+                <div class="bot-avatar small-avatar">U</div>
+                <div class="bubble">Halo! 👋 Saya <strong>AsepBot Akademik UNPAM</strong>.<br><br>Ada yang bisa saya bantu? Silakan tanyakan informasi seputar perkuliahan.</div>
+            </div>
+            <div class="suggestions" id="suggestions">
+                <span>Coba tanyakan:</span>
+                <button type="button" class="suggestion">Informasi cuti kuliah</button>
+                <button type="button" class="suggestion">Cara daftar wisuda</button>
+                <button type="button" class="suggestion">Informasi izin kuliah</button>
             </div>
         </div>
-    `;
+        <form class="input-area" id="chatForm">
+            <input type="text" id="message" placeholder="Ketik pertanyaan kamu..." autocomplete="off" aria-label="Ketik pertanyaan">
+            <button type="submit" aria-label="Kirim pesan">➤</button>
+        </form>
+        <div class="chat-footnote">AsepBot dapat membantu memberikan informasi akademik.</div>
+    </section>
 
-    input.value = "";
+    <script>
+        const chatPopup = document.getElementById("chatPopup");
+        const chatLauncher = document.getElementById("chatLauncher");
+        const messageInput = document.getElementById("message");
+        const chatbox = document.getElementById("chatbox");
 
-    chatbox.scrollTop = chatbox.scrollHeight;
-
-
-    try {
-
-        const response = await fetch("/chat", {
-            method: "POST",
-
-            headers: {
-                "Content-Type": "application/json"
-            },
-
-            body: JSON.stringify({
-                message: message
-            })
-        });
-
-
-        if (!response.ok) {
-            throw new Error("Server error");
+        function openChat() {
+            chatPopup.classList.add("active");
+            chatPopup.setAttribute("aria-hidden", "false");
+            chatLauncher.setAttribute("aria-expanded", "true");
+            setTimeout(() => messageInput.focus(), 180);
         }
 
+        function closeChat() {
+            chatPopup.classList.remove("active");
+            chatPopup.setAttribute("aria-hidden", "true");
+            chatLauncher.setAttribute("aria-expanded", "false");
+        }
 
-        const data = await response.json();
-
-
-       
-        // =========================
-        // PESAN BOT
-        // =========================
-
-        const botMessage = document.createElement("div");
-        botMessage.className = "message bot";
-
-        const bubble = document.createElement("div");
-        bubble.className = "bubble";
-
-        const responseText = document.createElement("div");
-
-        // Pisahkan teks dan URL
-        const parts = data.response.split(/(https?:\/\/[^\s]+)/g);
-
-        parts.forEach(part => {
-            if (/^https?:\/\/[^\s]+$/.test(part)) {
-                const link = document.createElement("a");
-                link.href = part;
-                link.textContent = part;
-                link.target = "_blank";
-                link.rel = "noopener noreferrer";
-                responseText.appendChild(link);
-            } else {
-                responseText.appendChild(
-                    document.createTextNode(part)
-                );
-            }
+        chatLauncher.addEventListener("click", () => {
+            chatPopup.classList.contains("active") ? closeChat() : openChat();
+        });
+        document.getElementById("chatClose").addEventListener("click", closeChat);
+        ["heroChatButton", "serviceChatButton", "infoChatButton"].forEach(id => {
+            document.getElementById(id).addEventListener("click", openChat);
         });
 
-        bubble.appendChild(responseText);
+        document.getElementById("menuToggle").addEventListener("click", () => {
+            document.getElementById("mainNav").classList.toggle("open");
+        });
 
-        // Informasi intent dan confidence
-        const info = document.createElement("div");
-        info.className = "info";
-        info.appendChild(document.createTextNode(
-            `Intent: ${data.intent} | Confidence: ${(data.confidence * 100).toFixed(2)}%`
-        ));
-        info.appendChild(document.createElement("br"));
-        info.appendChild(document.createTextNode(
-            `Akurasi: ${data.akurasi}% | Validasi 5-fold: ${data.validasi}%`
-        ));
+        document.querySelectorAll(".suggestion").forEach(button => {
+            button.addEventListener("click", () => {
+                messageInput.value = button.textContent;
+                sendMessage();
+            });
+        });
 
-        bubble.appendChild(info);
-        botMessage.appendChild(bubble);
-        chatbox.appendChild(botMessage);
+        document.getElementById("chatForm").addEventListener("submit", event => {
+            event.preventDefault();
+            sendMessage();
+        });
 
-        chatbox.scrollTop = chatbox.scrollHeight;
+        function addMessage(text, type) {
+            const row = document.createElement("div");
+            row.className = "message " + type;
+            if (type === "bot") {
+                const avatar = document.createElement("div");
+                avatar.className = "bot-avatar small-avatar";
+                avatar.textContent = "U";
+                row.appendChild(avatar);
+            }
+            const bubble = document.createElement("div");
+            bubble.className = "bubble";
+            bubble.textContent = text;
+            row.appendChild(bubble);
+            chatbox.appendChild(row);
+            chatbox.scrollTop = chatbox.scrollHeight;
+            return bubble;
+        }
 
-    } catch (error) {
+        async function sendMessage() {
+            const message = messageInput.value.trim();
+            if (!message) return;
 
-        console.error(error);
+            const welcome = document.getElementById("welcomeMessage");
+            const suggestions = document.getElementById("suggestions");
+            if (welcome) welcome.style.display = "none";
+            if (suggestions) suggestions.style.display = "none";
 
-        chatbox.innerHTML += `
-            <div class="message bot">
-                <div class="bubble error">
-                    Terjadi kesalahan saat menghubungi server.
-                </div>
-            </div>
-        `;
-    }
-}
+            addMessage(message, "user");
+            messageInput.value = "";
+            messageInput.focus();
 
+            const loadingBubble = addMessage("AsepBot sedang mengetik...", "bot");
 
-// =========================
-// ENTER UNTUK MENGIRIM
-// =========================
+            try {
+                const response = await fetch("/chat", {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify({ message: message })
+                });
 
-document.getElementById("message").addEventListener("keydown", function(event) {
+                if (!response.ok) throw new Error("Server error");
+                const data = await response.json();
 
-    if (event.key === "Enter") {
+                loadingBubble.textContent = "";
+                const parts = String(data.response || "Maaf, belum ada jawaban.").split(/(https?:\/\/[^\s]+)/g);
+                parts.forEach(part => {
+                    if (/^https?:\/\/[^\s]+$/.test(part)) {
+                        const link = document.createElement("a");
+                        link.href = part;
+                        link.textContent = part;
+                        link.target = "_blank";
+                        link.rel = "noopener noreferrer";
+                        loadingBubble.appendChild(link);
+                    } else {
+                        loadingBubble.appendChild(document.createTextNode(part));
+                    }
+                });
 
-        event.preventDefault();
+                if (data.intent !== undefined || data.confidence !== undefined) {
+                    const info = document.createElement("div");
+                    info.className = "info";
+                    const confidence = Number(data.confidence || 0);
+                    info.textContent = `Intent: ${data.intent ?? "-"} | Confidence: ${(confidence * 100).toFixed(2)}%`;
+                    if (data.akurasi !== undefined || data.validasi !== undefined) {
+                        info.appendChild(document.createElement("br"));
+                        info.appendChild(document.createTextNode(`Akurasi: ${data.akurasi ?? "-"}% | Validasi 5-fold: ${data.validasi ?? "-"}%`));
+                    }
+                    loadingBubble.appendChild(info);
+                }
+                chatbox.scrollTop = chatbox.scrollHeight;
+            } catch (error) {
+                loadingBubble.textContent = "Maaf, terjadi kesalahan saat menghubungi server. Pastikan aplikasi chatbot sedang berjalan.";
+                loadingBubble.classList.add("error");
+            }
+        }
 
-        sendMessage();
-    }
-
-});
-
-</script>
-
+        document.addEventListener("keydown", event => {
+            if (event.key === "Escape") closeChat();
+        });
+    </script>
 </body>
 </html>
