@@ -1,4 +1,5 @@
 from flask import Flask, request, jsonify, render_template
+import os
 import json
 import re
 import random
@@ -10,12 +11,19 @@ from text_utils import (
     preprocess_text
 )
 
-app = Flask(__name__)
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
-model = joblib.load("model/chatbot_model.pkl")
-vectorizer = joblib.load("model/tfidf_vectorizer.pkl")
+app = Flask(
+    __name__,
+    template_folder=os.path.join(BASE_DIR, "templates"),
+    static_folder=os.path.join(BASE_DIR, "static")
+)
 
-with open("data/intents.json", "r", encoding="utf-8") as file:
+# Load model & dataset dengan path absolut
+model = joblib.load(os.path.join(BASE_DIR, "model", "chatbot_model.pkl"))
+vectorizer = joblib.load(os.path.join(BASE_DIR, "model", "tfidf_vectorizer.pkl"))
+
+with open(os.path.join(BASE_DIR, "data", "intents.json"), "r", encoding="utf-8") as file:
     data = json.load(file)
 
 KEYWORD_RULES = {
@@ -48,7 +56,6 @@ def get_response(intent_tag):
 
 
 def chatbot(user_input):
-    # Jalankan normalisasi slang & koreksi typo
     corrected_input = clean_and_correct_text(user_input, vocabulary=vocabulary)
 
     # Prioritas 1: Keyword eksak
@@ -61,7 +68,7 @@ def chatbot(user_input):
             "corrected_text": corrected_input
         }
 
-    # Prioritas 2: Prediksi ML
+    # Prioritas 2: Prediksi Machine Learning
     processed_input = preprocess_text(corrected_input, vocabulary=vocabulary)
     if not processed_input:
         return {

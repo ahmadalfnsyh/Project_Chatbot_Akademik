@@ -143,12 +143,10 @@ def correct_typo(words, vocabulary=None):
     """Tahap 2: Perbaiki typo lewat kamus eksplisit lalu fuzzy matching."""
     corrected = []
     for w in words:
-        # Cek kamus typo eksplisit dulu
         if w in TYPO_MAP:
             corrected.append(TYPO_MAP[w])
             continue
 
-        # Jika vocabulary disediakan (saat runtime Flask), jalankan fuzzy matching
         if vocabulary and len(w) >= 4 and w not in vocabulary:
             match = process.extractOne(w, vocabulary, scorer=fuzz.ratio, score_cutoff=85)
             corrected.append(match[0] if match else w)
@@ -159,7 +157,7 @@ def correct_typo(words, vocabulary=None):
 
 
 def clean_and_correct_text(text, vocabulary=None):
-    """Pipeline lengkap: cleaning -> slang -> typo."""
+    """Pipeline cleaning -> slang -> typo."""
     text = text.lower()
     text = re.sub(r'[^a-zA-Z0-9\s]', ' ', text)
     words = text.split()

@@ -21,8 +21,9 @@ body {
 
 .chat-container {
     width: 450px;
-    height: 650px;
-
+    max-width: 95vw;
+    height: 90vh;
+    max-height: 650px;
     background: white;
 
     border-radius: 15px;
