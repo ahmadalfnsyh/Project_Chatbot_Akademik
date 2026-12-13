@@ -15,6 +15,12 @@
 
         <!-- Header -->
         <div class="chat-header">
+            <!-- BARU: logo UNPAM -->
+            <img
+                src="{{ url_for('static', filename='LOGO_UNPAM.webp') }}"
+                alt="Logo Universitas Pamulang"
+                class="unpam-logo"
+            >
             <h2>Chatbot Akademik</h2>
             <p>Asisten informasi akademik mahasiswa</p>
         </div>
@@ -23,7 +29,8 @@
         <div id="chatbox" class="chatbox">
 
             <!-- Pesan awal Bot -->
-            <div class="message bot">
+            <!-- BARU: ditambah id supaya bisa disembunyikan saat chat dimulai -->
+            <div class="message bot" id="welcomeMessage">
                 <div class="bubble">
                     Halo! Saya Chatbot Akademik.<br>
                     Silakan tanyakan informasi seputar perkuliahan,
@@ -62,6 +69,12 @@ async function sendMessage() {
     const message = input.value.trim();
 
     if (message === "") return;
+
+    // BARU: sembunyikan pesan sambutan setelah pesan pertama dikirim
+    const welcome = document.getElementById("welcomeMessage");
+    if (welcome) {
+        welcome.style.display = "none";
+    }
 
 
     // =========================
@@ -108,20 +121,53 @@ async function sendMessage() {
         // PESAN BOT
         // =========================
 
-        chatbox.innerHTML += `
-            <div class="message bot">
-                <div class="bubble">
-                    ${data.response}
+        // BARU: balasan dibuat dengan DOM agar URL menjadi link yang bisa diklik
+        const botMessage = document.createElement("div");
+        botMessage.className = "message bot";
 
-                    <div class="info">
-                        Intent: ${data.intent}
-                        |
-                        Confidence:
-                        ${(data.confidence * 100).toFixed(2)}%
-                    </div>
-                </div>
-            </div>
-        `;
+        const bubble = document.createElement("div");
+        bubble.className = "bubble";
+
+        const responseText = document.createElement("div");
+
+        // Pisahkan teks dan URL
+        const parts = data.response.split(/(https?:\/\/[^\s]+)/g);
+
+        parts.forEach(part => {
+            if (/^https?:\/\/[^\s]+$/.test(part)) {
+                const link = document.createElement("a");
+                link.href = part;
+                link.textContent = part;
+                link.target = "_blank";
+                link.rel = "noopener noreferrer";
+                responseText.appendChild(link);
+            } else {
+                responseText.appendChild(
+                    document.createTextNode(part)
+                );
+            }
+        });
+
+        bubble.appendChild(responseText);
+
+        // Informasi intent dan confidence
+        const info = document.createElement("div");
+        info.className = "info";
+        info.appendChild(document.createTextNode(
+            `Intent: ${data.intent} | Confidence: ${(data.confidence * 100).toFixed(2)}%`
+        ));
+
+        // BARU: akurasi dan validasi model (hanya tampil jika datanya ada)
+        if (data.akurasi != null && data.validasi != null) {
+            info.appendChild(document.createElement("br"));
+            info.appendChild(document.createTextNode(
+                `Akurasi: ${data.akurasi}% | Validasi 5-fold: ${data.validasi}%`
+            ));
+        }
+
+        bubble.appendChild(info);
+        botMessage.appendChild(bubble);
+        chatbox.appendChild(botMessage);
 
         chatbox.scrollTop = chatbox.scrollHeight;
 
