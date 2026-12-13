@@ -1,44 +1,44 @@
 {
-  "tanggal_latih": "14-12-2026 00:40",
-  "jumlah_data": 226,
+  "tanggal_latih": "14-12-2026 01:04",
+  "jumlah_data": 303,
   "jumlah_intent": 8,
-  "data_latih": 180,
-  "data_uji": 46,
-  "akurasi_pengujian": 100.0,
+  "data_latih": 242,
+  "data_uji": 61,
+  "akurasi_pengujian": 98.36,
   "validasi_per_fold": [
     100.0,
     100.0,
     100.0,
-    100.0,
-    100.0
+    98.33,
+    96.67
   ],
-  "validasi_rata2": 100.0,
-  "validasi_std": 0.0,
-  "macro_f1": 1.0,
+  "validasi_rata2": 99.0,
+  "validasi_std": 1.33,
+  "macro_f1": 0.99,
   "per_intent": {
     "cuti_kuliah": {
       "precision": 1.0,
       "recall": 1.0,
       "f1": 1.0,
-      "support": 3
+      "support": 5
     },
-    "daftar wisuda": {
+    "daftar_wisuda": {
       "precision": 1.0,
-      "recall": 1.0,
-      "f1": 1.0,
-      "support": 7
+      "recall": 0.9,
+      "f1": 0.95,
+      "support": 10
     },
     "izin_kuliah": {
       "precision": 1.0,
       "recall": 1.0,
       "f1": 1.0,
-      "support": 4
+      "support": 7
     },
     "jadwal_kuliah": {
       "precision": 1.0,
       "recall": 1.0,
       "f1": 1.0,
-      "support": 4
+      "support": 6
     },
     "jadwal_uas": {
       "precision": 1.0,
@@ -56,13 +56,13 @@
       "precision": 1.0,
       "recall": 1.0,
       "f1": 1.0,
-      "support": 6
+      "support": 7
     },
     "syarat_wisuda": {
-      "precision": 1.0,
+      "precision": 0.92,
       "recall": 1.0,
-      "f1": 1.0,
-      "support": 8
+      "f1": 0.96,
+      "support": 12
     }
   }
 }
