@@ -15,28 +15,25 @@
 
         <!-- Header -->
         <div class="chat-header">
-            <!-- BARU: logo UNPAM -->
-            <img
-                src="{{ url_for('static', filename='LOGO_UNPAM.webp') }}"
-                alt="Logo Universitas Pamulang"
-                class="unpam-logo"
-            >
-            <h2>Chatbot Akademik</h2>
-            <p>Asisten informasi akademik mahasiswa</p>
+        <img
+            src="{{ url_for('static', filename='LOGO_UNPAM.webp') }}"
+            alt="Logo Universitas Pamulang"
+            class="unpam-logo"
+        >
+        <h1>Selamat datang,<br>Mahasiswa!</h1>
+        <p>Saya AsepBot Akademik UNPAM.</p>
         </div>
+
 
         <!-- Area Chat -->
         <div id="chatbox" class="chatbox">
 
             <!-- Pesan awal Bot -->
-            <!-- BARU: ditambah id supaya bisa disembunyikan saat chat dimulai -->
-            <div class="message bot" id="welcomeMessage">
-                <div class="bubble">
-                    Halo! Saya Chatbot Akademik.<br>
-                    Silakan tanyakan informasi seputar perkuliahan,
-                    UTS, UAS, wisuda, cuti, dan lainnya.
+             <div class="message bot" id="welcomeMessage">
+                <div class="bubble_welcome">
+                     Silakan tanyakan informasi sekitar perkuliahan.
                 </div>
-            </div>
+             </div>
 
         </div>
 
@@ -67,14 +64,14 @@ async function sendMessage() {
     const chatbox = document.getElementById("chatbox");
 
     const message = input.value.trim();
-
-    if (message === "") return;
-
-    // BARU: sembunyikan pesan sambutan setelah pesan pertama dikirim
+    
+    if (message !== "") {
     const welcome = document.getElementById("welcomeMessage");
     if (welcome) {
         welcome.style.display = "none";
-    }
+    }}
+
+    if (message === "") return;
 
 
     // =========================
@@ -117,11 +114,11 @@ async function sendMessage() {
         const data = await response.json();
 
 
+       
         // =========================
         // PESAN BOT
         // =========================
 
-        // BARU: balasan dibuat dengan DOM agar URL menjadi link yang bisa diklik
         const botMessage = document.createElement("div");
         botMessage.className = "message bot";
 
@@ -156,21 +153,16 @@ async function sendMessage() {
         info.appendChild(document.createTextNode(
             `Intent: ${data.intent} | Confidence: ${(data.confidence * 100).toFixed(2)}%`
         ));
-
-        // BARU: akurasi dan validasi model (hanya tampil jika datanya ada)
-        if (data.akurasi != null && data.validasi != null) {
-            info.appendChild(document.createElement("br"));
-            info.appendChild(document.createTextNode(
-                `Akurasi: ${data.akurasi}% | Validasi 5-fold: ${data.validasi}%`
-            ));
-        }
+        info.appendChild(document.createElement("br"));
+        info.appendChild(document.createTextNode(
+            `Akurasi: ${data.akurasi}% | Validasi 5-fold: ${data.validasi}%`
+        ));
 
         bubble.appendChild(info);
         botMessage.appendChild(bubble);
         chatbox.appendChild(botMessage);
 
         chatbox.scrollTop = chatbox.scrollHeight;
-
 
     } catch (error) {
 
