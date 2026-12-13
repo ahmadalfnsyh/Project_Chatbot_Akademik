@@ -30,10 +30,12 @@
                 "Kapan perkuliahan tahun ajaran baru dimulai?",
                 "Tanggal masuk kuliah semester baru berapa?",
                 "Kapan kegiatan perkuliahan dimulai lagi?",
-                "Kapan semester baru mulai?"
+                "Kapan semester baru mulai?",
+                "Tanggal perkuliahan dimulai kapan?"
             ],
             "responses": [
-                "Perkuliahan tahun ajaran 2026/2027 berlangsung pada 31 Agustus–19 Desember 2026."
+                
+                "Perkuliahan tahun ajaran 2026/2027 dimulai pada tanggal 31 Agustus 2026 - 19 desember 2026."
             ]
         },
         {
@@ -68,7 +70,9 @@
                 "Kapan pekan UTS dimulai?",
                 "Pekan UTS dimulai tanggal berapa?",
                 "UTS diadakan bulan apa?",
-                "Ujian tengah semester bulan apa?"
+                "Ujian tengah semester bulan apa?",
+                "Kapan ujian tengah semester?",
+                "Pelaksanaan ujian tengah semester kapan?"
             ],
             "responses": [
                 "Pekan UTS berlangsung pada 19–24 Oktober 2026."
@@ -114,7 +118,9 @@
                 "UAS diadakan bulan apa?",
                 "Jadwal UAS bulan apa?",
                 "Kapan pekan UAS dimulai?",
-                "Pekan UAS dimulai tanggal berapa?"
+                "Pekan UAS dimulai tanggal berapa?",
+                "Kapan ujian akhir semester?",
+                "Pelaksanaan ujian akhir semester kapan?"
             ],
             "responses": [
                 "Pekan UAS berlangsung pada 14–19 Desember 2026."
@@ -144,10 +150,46 @@
                 "Haruskah saya menyelesaikan revisi skripsi sebelum wisuda?",
                 "Apa yang harus diselesaikan sebelum mengikuti wisuda?",
                 "Apakah tugas akhir harus selesai direvisi sebelum wisuda?",
-                "Apa persyaratan akademik dan administrasi untuk wisuda?"
+                "Apa persyaratan akademik dan administrasi untuk wisuda?",
+                "Syarat buat ikut wisuda apa aja ya?",
+                "Sebelum wisuda saya harus penuhi persyaratan apa saja?",
+                "Apakah saat ingin wisuda ada persyaratan khususnya?",
+                "Persyaratan wisuda apa aja?",
+                "Syarat mengikuti wisuda apa?",
+                "Mahasiswa yang mau wisuda harus memenuhi syarat apa?",
+                "Apa syarat mahaiswa bisa wisuda?",
+                "Kalau ingin wisuda apa saja syaratnya?",
+                "Mau ikut wisuda harus punya syarat apa?",
+                "Untuk bisa wisuda harus memenuhi apa?",
+                "Kalau mau ikut wisuda persyaratannya apa?",
+                "Sebelum ikut wisuda harus menyiapkan apa?",
+                "Apa saja yang harus disiapkan sebelum wisuda?",
+                "Mahasiswa yang mau wisuda harus memenuhi apa?",
+                "Untuk mengikuti wisuda perlu memenuhi apa saja?",
+                "Ketentuan untuk mengikuti wisuda apa saja?",
+                "Syarat supaya bisa ikut wisuda apa?",
+                "Kalau mau wisuda syaratnya apa?",
+                "Kalau mau wisuda harus memenuhi syarat apa?",
+                "Mau wisuda harus memenuhi syarat apa saja?",
+                "Kalau mau ikut wisuda syaratnya apa?",
+                "Untuk ikut wisuda syaratnya apa?",
+                "Kalau ingin wisuda harus memenuhi syarat apa?",
+                "Untuk bisa ikut wisuda harus memenuhi syarat apa?",
+                "Apa saja syarat yang harus dipenuhi sebelum wisuda?",
+                "Sebelum wisuda harus memenuhi syarat apa saja?",
+                "Persyaratan yang harus dipenuhi untuk wisuda apa saja?",
+                "IPK minimal buat wisuda berapa?",
+                "Berapa IPK minimal untuk bisa wisuda?",
+                "IPK minimal untuk wisuda berapa?",
+                "IPK minimal untuk mengikuti wisuda berapa?",
+                "IPK minimal untuk bisa ikut wisuda berapa?",
+                "IPK minimal untuk bisa ikut wisuda berapa ya?",
+                "IPK minimal berapa untuk wisuda?",
+                "Berapa IPK minimal agar bisa mengikuti wisuda?"
             ],
             "responses": [
-                "Syarat utama wisuda di Unpam meliputi lulus yudisium prodi, menyelesaikan urusan akademik dan administrasi, melunasi SPP/UKT, serta menyelesaikan revisi skripsi atau tugas akhir. Detail persyaratan dapat berubah, jadi cek informasi resmi di wisuda.unpam.ac.id."
+                "Syarat utama wisuda di Unpam meliputi lulus yudisium prodi, menyelesaikan urusan akademik dan administrasi, melunasi SPP/UKT, serta menyelesaikan revisi skripsi atau tugas akhir. Detail persyaratan dapat berubah, jadi cek informasi resmi di https://wisuda.unpam.ac.id.",
+                "Referensi terkait: https://wisuda.unpam.ac.id."
             ]
         },
         {
@@ -190,10 +232,24 @@
                 "Saya mau registrasi wisuda secara online, bagaimana caranya?",
                 "Kalau sudah masuk website wisuda, selanjutnya apa?",
                 "Saya sudah memenuhi syarat, bagaimana cara daftar wisuda?",
-                "Bagaimana cara daftar wisuda melalui situs Unpam?"
+                "Bagaimana cara daftar wisuda melalui situs Unpam?",
+                "Bagaimana prosedur daftar wisuda?",
+                "Kalau mau ikut wisuda bagaimana cara daftarnya?",
+                "Saya ingin ikut wisuda, bagaimana cara mendaftarnya?",
+                "Untuk ikut wisuda harus melakukan pendaftaran di mana?",
+                "Kalau mau ikut wisuda harus daftar di mana?",
+                "Kalau mau ikut wisuda harus daftar lewat apa?",
+                "Kalau mau ikut wisuda harus daftar lewat website apa?",
+                "Kalau mau ikut wisuda harus daftar lewat situs apa?",
+                "Kalau mau ikut wisuda harus daftar lewat laman apa?",
+                "Kalau mau ikut wisuda harus daftar lewat portal apa?",
+                "Kalau mau ikut wisuda harus daftar lewat halaman apa?",
+                "Kalau mau ikut wisuda harus daftar lewat situs resmi apa?",
+                "Kalau mau ikut wisuda harus daftar lewat laman resmi apa?",
+                "Kalau mau ikut wisuda harus daftar lewat portal resmi apa?"
             ],
             "responses": [
-                "Pendaftaran wisuda dilakukan melalui wisuda.unpam.ac.id. Login menggunakan akun mahasiswa, lalu ikuti petunjuk untuk mengisi data, mengunggah dokumen, dan melakukan pembayaran. Jika periode pendaftaran sudah ditutup, kamu mungkin perlu mendaftar pada periode berikutnya."
+                "Pendaftaran wisuda dilakukan melalui https://wisuda.unpam.ac.id. Login menggunakan akun mahasiswa, lalu ikuti petunjuk untuk mengisi data, mengunggah dokumen, dan melakukan pembayaran. Jika periode pendaftaran sudah ditutup, kamu mungkin perlu mendaftar pada periode berikutnya."
             ]
         },
         {
@@ -226,7 +282,8 @@
                 "Apakah mahasiswa boleh cuti kuliah?"
             ],
             "responses": [
-                "Ketentuan cuti kuliah perlu dikonfirmasi ke pihak akademik Unpam. Secara umum, pengajuan dilakukan pada awal semester saat registrasi ulang dengan alasan yang jelas dan sesuai ketentuan administrasi. Pastikan syarat, batas pengajuan, dan status pembayaran dikonfirmasi melalui kanal resmi kampus."
+                "Ketentuan cuti kuliah perlu dikonfirmasi ke pihak akademik Unpam. Secara umum, pengajuan dilakukan pada awal semester saat registrasi ulang dengan alasan yang jelas dan sesuai ketentuan administrasi. Pastikan syarat, batas pengajuan, dan status pembayaran dikonfirmasi melalui kanal resmi kampus.",
+                "Minimal sudah kuliah 2 semester. Diajukan awal semester saat registrasi ulang (alasan jelas & SPP lunas).\n Maksimal 2 kali selama studi. Melebihi batas ini berstatus Drop Out (D.O). untuk lebih jelasnya bisa menghubungi bagian akademik di kampus atau di website https://ftiunpam.com/ atau https://my.unpam.ac.id."
             ]
         },
         {
@@ -260,10 +317,15 @@
                 "Saya tidak bisa mengikuti kuliah hari ini, harus bagaimana?",
                 "Bagaimana memberi tahu dosen kalau tidak masuk kelas?",
                 "Kalau izin tidak masuk satu pertemuan bagaimana?",
-                "Saya tidak bisa hadir kuliah karena ada keperluan"
+                "Saya tidak bisa hadir kuliah karena ada keperluan",
+                "Kalau tidak bisa hadir di kelas harus bagaimana?",
+                "Kalau berhalangan hadir di kelas harus bagaimana?",
+                "Kalau berhalangan mengikuti perkuliahan harus bagaimana?",
+                "saya tidak bisa masuk kuliah karena sakit"
             ],
             "responses": [
-                "Jika tidak bisa hadir, ikuti prosedur izin yang berlaku dan hubungi dosen atau pihak akademik jika diperlukan. Cek kanal resmi My Unpam di my.unpam.ac.id untuk informasi presensi dan ketentuan ketidakhadiran. Perhatikan batas minimal kehadiran yang berlaku di program studimu."
+                "Jika tidak bisa hadir, ikuti prosedur izin yang berlaku dan hubungi dosen atau pihak akademik jika diperlukan. Cek kanal resmi My Unpam di https://my.unpam.ac.id untuk informasi presensi dan ketentuan ketidakhadiran. Perhatikan batas minimal kehadiran yang berlaku di program studimu.",
+                "Mengajukan izin/presensi pengganti via https://my.unpam.ac.id\n Ketentuan Kehadiran <75% dipastikan mendapatkan nilai D/E.\n Konsekuensi : Wajib mengulang kelas di Semester 7 atau Semester Antara via https://my.unpam.ac.id."
             ]
         },
         {
@@ -306,7 +368,8 @@
                 "Bagaimana cara validasi poin Sispema?"
             ],
             "responses": [
-                "Sispema adalah sistem untuk pencatatan poin prestasi atau kegiatan mahasiswa. Berdasarkan ketentuan yang digunakan chatbot ini, mahasiswa perlu memiliki minimal 100 poin sebelum sidang skripsi atau tugas akhir. Poin dapat berasal dari sertifikat kegiatan seperti seminar, pelatihan, atau lomba, lalu diinput dan divalidasi melalui sispema.unpam.ac.id. Pastikan ketentuan terbaru dikonfirmasi ke kampus."
+                "Sispema adalah sistem untuk pencatatan poin prestasi atau kegiatan mahasiswa. Berdasarkan ketentuan yang digunakan chatbot ini, mahasiswa perlu memiliki minimal 100 poin sebelum sidang skripsi atau tugas akhir. Poin dapat berasal dari sertifikat kegiatan seperti seminar, pelatihan, atau lomba, lalu diinput dan divalidasi melalui https://sispema.unpam.ac.id. Pastikan ketentuan terbaru dikonfirmasi ke kampus.",
+                "Sebelum sidang skripsi/tugas akhir di https://unpam.ac.id, mahasiswa wajib memiliki minimal 100 poin Sispema.\n Poin diperoleh dari sertifikat kegiatan seperti seminar, pelatihan, atau lomba, kemudian diinput dan divalidasi melalui https://sispema.unpam.ac.id."
             ]
         }
     ]
