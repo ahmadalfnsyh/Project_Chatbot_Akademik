@@ -75,21 +75,23 @@ for i in range(min(5, len(patterns))):
     print(f"Hasil: {processed_patterns[i]}")
     print()
 
-# 6. TF-IDF
-vectorizer = TfidfVectorizer()
-
-X = vectorizer.fit_transform(processed_patterns)
-
-print("Ukuran data TF-IDF:", X.shape)
-
-# 7. MEMBAGI DATA TRAINING DAN TESTING
-X_train, X_test, y_train, y_test = train_test_split(
-    X,
+# 6. MEMBAGI DATA TRAINING DAN TESTING
+X_train_text, X_test_text, y_train, y_test = train_test_split(
+    processed_patterns,
     tags,
     test_size=0.2,
     random_state=42,
     stratify=tags
 )
+
+# 7. TF-IDF
+vectorizer = TfidfVectorizer()
+
+X_train = vectorizer.fit_transform(X_train_text)
+X_test = vectorizer.transform(X_test_text)
+
+print("Ukuran data training TF-IDF:", X_train.shape)
+print("Ukuran data testing TF-IDF :", X_test.shape)
 
 print("\nPembagian data:")
 print("Data training:", X_train.shape[0])
@@ -146,7 +148,7 @@ joblib.dump(vectorizer, "model/tfidf_vectorizer.pkl")
 
 # 15. MENYIMPAN DATA INTENT
 joblib.dump(
-    list(set(tags)),
+    sorted(set(tags)),
     "model/intent_tags.pkl"
 )
 
